@@ -95,7 +95,7 @@ I like turning complex problems into **simple, reliable, and elegant solutions**
 ```yaml
 name: Vishal Ranaut
 role: Software Engineer / Full Stack Developer
-experience: 4+ years
+experience: 5+ years
 approach:
   - Start with an MVP slice and clear success metrics
   - Prioritize testability, observability, and performance
